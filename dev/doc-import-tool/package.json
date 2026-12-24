@@ -57,7 +57,7 @@
     "@hcengineering/collaborator-client": "workspace:^0.7.18",
     "commander": "^14.0.0",
     "domhandler": "^5.0.3",
-    "domutils": "^3.1.0",
+    "domutils": "^4.1.2",
     "htmlparser2": "^9.0.0",
     "mammoth": "^1.9.0",
     "docx4js": "^3.2.20",
